@@ -10,3 +10,7 @@ Guides:
 [How to mine 42](https://github.com/FourtyTwo/42/wiki/How-to-mine-42)
 
 [JSON RPC Documentation For Walletd and 42d](https://github.com/FourtyTwo/42/wiki/JSON-RPC-documentation-for-Walletd-And-42d)
+
+Cryptocurrency Basics:
+
+[What is a Blockchain?](https://github.com/FourtyTwo/42/wiki/Cryptocurrency-Basics:-What-is-a-blockchain%3F)
