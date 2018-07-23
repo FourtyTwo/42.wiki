@@ -16,3 +16,15 @@ Guides:
 Cryptocurrency Basics:
 
 [What is a Blockchain?](https://github.com/FourtyTwo/42/wiki/Cryptocurrency-Basics:-What-is-a-blockchain%3F)
+
+And also, a special thank you to the following people on our discord:
+
+Sublime (Also lime)
+
+JukeGame
+
+Jedi Ghost
+
+Without these fine folks 42 never would have gotten off it's feet. Let their names be memorialized for as long as 42 lives.
+
+Be Positive, Believe, and DON'T PANIC! 
