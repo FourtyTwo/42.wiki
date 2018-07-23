@@ -19,11 +19,13 @@ Cryptocurrency Basics:
 
 ### And also, a special thank you to the following people on our discord:
 
-**Sublime (Also lime)**
+**Sublime - also lime**
 
-**JukeGame**
+**JukeGame - Also siteman**
 
-**Jedi Ghost**
+**Jedi Ghost - AKA Big Boss**
+
+**TwentyOneOuts - The siteman** 
 
 **Without these fine folks 42 never would have gotten off it's feet. Let their names be memorialized for as long as 42 lives.**
 
