@@ -27,6 +27,8 @@ Cryptocurrency Basics:
 
 **TwentyOneOuts - The siteman** 
 
+**Domini384 - Support Dude**
+
 **Without these fine folks 42 never would have gotten off it's feet. Let their names be memorialized for as long as 42 lives.**
 
 
