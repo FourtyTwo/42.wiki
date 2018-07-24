@@ -21,7 +21,7 @@ Cryptocurrency Basics:
 
 **Sublime - also lime**
 
-**JukeGame - Also siteman**
+**JukeGame - Creator man**
 
 **Jedi Ghost - AKA Big Boss**
 
