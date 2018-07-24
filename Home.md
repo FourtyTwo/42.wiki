@@ -19,7 +19,7 @@ Cryptocurrency Basics:
 
 ### And also, a special thank you to the following people on our discord:
 
-**Hideo Kojima - He probably was here **
+**Hideo Kojima - He probably was here**
 
 **Sublime - also lime**
 
