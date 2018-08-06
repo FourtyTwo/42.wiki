@@ -29,8 +29,7 @@ Cryptocurrency Basics:
 
 **TwentyOneOuts - The siteman** 
 
-**Domini384 - Support Dude - foUrCKnWArFCqTicrBPKZYKJw9dTvmJMVXp1skiiWEFgZZ65PtrR3H2eZ7cb4LeGEENu
-5C4Ka1CXc7EtJmkt1fW41dJMkjfmDe **
+**Domini384 - Support Dude - foUrCKnWArFCqTicrBPKZYKJw9dTvmJMVXp1skiiWEFgZZ65PtrR3H2eZ7cb4LeGEENu5C4Ka1CXc7EtJmkt1fW41dJMkjfmDe**
 
 **PsychoSterope - Cool Pool Bro - foUrXo1hpBrhdwpRiDvuu8j7jsswfcfYP6fw1a3RXxjkdUzPX2CEctU2C6fKEpdevjDngp1Dj7oQh1gADgSag9Pi8zdr9d9UMM**
 
