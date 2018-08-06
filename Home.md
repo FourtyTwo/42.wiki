@@ -31,7 +31,7 @@ Cryptocurrency Basics:
 
 **Domini384 - Support Dude**
 
-**PsychoSterope - Cool Pool Bro**
+**PsychoSterope - Cool Pool Bro - foUrXo1hpBrhdwpRiDvuu8j7jsswfcfYP6fw1a3RXxjkdUzPX2CEctU2C6fKEpdevjDngp1Dj7oQh1gADgSag9Pi8zdr9d9UMM**
 
 **Without these fine folks 42 never would have gotten off it's feet. Let their names be memorialized for as long as 42 lives.**
 
