@@ -25,7 +25,7 @@ Cryptocurrency Basics:
 
 **JukeGame - Creator man**
 
-**Jedi Ghost - AKA Big Boss**
+**Jedi Ghost - AKA Big Boss - foUrUz9E4nNAdUbsB8RGruFeAUhihmQCm1Wk4S81xnoeCq8umCTpUJm3T172hPcnMA4RDSvc86TafCXSfgUy9kMS7tAvcr7he3**
 
 **TwentyOneOuts - The siteman** 
 
