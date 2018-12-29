@@ -11,11 +11,9 @@ Guides:
 
 [How to set up a pool](https://github.com/FourtyTwo/42/wiki/How-to-set-up-a-pool)
 
-[JSON RPC Documentation For Walletd and 42d](https://github.com/FourtyTwo/42/wiki/JSON-RPC-documentation-for-Walletd-And-42d)
 
 Cryptocurrency Basics:
 
-[What is a Blockchain?](https://github.com/FourtyTwo/42/wiki/Cryptocurrency-Basics:-What-is-a-blockchain%3F)
 
 ### And also, a special thank you to the following people on our discord:
 
